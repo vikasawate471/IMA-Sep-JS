@@ -6,3 +6,6 @@ console.log( "Student Information");
 console.log( "Name : Vikas");
 console.log( "Age : 28");
 console.log( "Course : Javascipt");
+
+console.log("my name is vikas")
+console.log("learning javascript")
